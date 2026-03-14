@@ -1,2 +1,2 @@
 # Python-Project
-This projects for Internship.
+Python developement
